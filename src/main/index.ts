@@ -10,7 +10,11 @@ function createWindow(): void {
     height: 670,
     show: false,
     autoHideMenuBar: true,
+<<<<<<< HEAD
     icon,
+=======
+    ...(process.platform === 'linux' ? { icon } : {}),
+>>>>>>> 1fd61dbbb542982677fc7b7a637058427bdd7aef
     webPreferences: {
       preload: join(__dirname, '../preload/index.js'),
       sandbox: false
